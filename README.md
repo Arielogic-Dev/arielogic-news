@@ -1,14 +1,17 @@
 編集者様へ<br>
 
+本リポジトリはArielogicのニュースページのサムネイル及びニュース内の画像をアップロードする場所です。<br>
+関係のない画像を入れるのはやめましょう。<br>
+
 プリセット画像<br>
-alk　arielogicの標準サムネイルです。<br>
-ald　arielogic deveroper communityのサムネイルです。<br>
-alfc　arielogic for scratchのサムネイルです。<br>
+alk　arielogicの標準サムネイルです。Arielogic運営報告等に使用してください。<br>
+ald　arielogic deveroper community（ALDC）のサムネイルです。ALDC関連に使用してください。<br>
+alfc　arielogic for scratch（ALFC）のサムネイルです。ALFC関連に使用してください。<br>
 
 <b>重要</b><br>
 本リポジトリは"共用"です。<br>
 画像を追加するとき、名前の重複を避けるため、ファイル名称は「西暦、月、日、n（number）、画像の順」にしてください。<br>
-例:2027年1月30日 記事の2つ目の画像の場合<br>
+例:2027年1月30日 ニュースページ内の2つ目の画像の場合<br>
 「20270130n2」<br>
 
 なお、既に基準とは異なる名前でコミットしてしまった場合、問題を防ぐため名前を再度編集する必要はありません。
